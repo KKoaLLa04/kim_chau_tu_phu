@@ -1,0 +1,31 @@
+.about-us-custom{
+    background-image: url(../../img/Picture2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white !important;
+}
+
+.about-us-custom2{
+    background-image: url(../../img/Picture1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white !important;
+}
+
+.about-us-custom3{
+    background-image: url(../../img/Picture3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white !important;
+}
+
+.about-us-custom4{
+    background-image: url(../../img/Picture2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white !important;
+}
